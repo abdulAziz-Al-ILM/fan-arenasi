@@ -1,0 +1,4 @@
+Car Concept. Eric Chadwick, © 2024 Darmstadt Graphics Group GmbH. CC BY 4.0 International.
+https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/CarConcept
+https://creativecommons.org/licenses/by/4.0/
+Based on a public-domain concept car by Unity Fan. This adaptation simplifies and quantizes the exterior mesh, omits the original textures, assigns four team liveries, and animates the wheels. No endorsement is implied.
